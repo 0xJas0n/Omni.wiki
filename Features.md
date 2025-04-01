@@ -1,0 +1,35 @@
+## Mandatory Features
+
+### General
+- Personalisation
+	- Name
+	- Character
+	- *Properties ?* 
+	- Custom settings
+	- User save file
+- Progression
+	- XP
+	- Coins (*OmniCoins*)
+	- Unlock maps (via Levels / Shop)
+	- Unlock characters (via Levels / Shop)
+	- *Gadgets (needed?)*
+
+### Game modes
+- Free-for-all (Solo)
+	- 4 players
+
+### Maps
+- Map 1
+	- Fixed size
+	- Obstacles
+- Map 2
+	- Fixed size
+	- Obstacles
+	- Fixed cloud
+	- Pick-ups (Health, Speed, No-Reload)
+	- *Healing* regions
+- Map 3
+	- Obstacles
+	- Growing cloud (map gets smaller)
+	- Pick-ups (Health, Speed, No-Reload)
+	- *Healing* regions
