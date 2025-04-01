@@ -1,10 +1,9 @@
 ## Mandatory Features
-
 ### General
 - Personalisation
 	- Name
 	- Character
-	- *Properties ?* 
+	- Character properties (Speed, Health, ...)
 	- Custom settings
 	- User save file
 - Progression
@@ -12,7 +11,7 @@
 	- Coins (*OmniCoins*)
 	- Unlock maps (via Levels / Shop)
 	- Unlock characters (via Levels / Shop)
-	- *Gadgets (needed?)*
+	- Gadgets/Skills (via Levels / Shop)
 
 ### Game modes
 - Free-for-all (Solo)
