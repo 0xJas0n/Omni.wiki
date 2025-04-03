@@ -6,7 +6,7 @@
 	- Character properties (Speed, Health, ...)
 	- Custom settings
 	- User save file
-- Progression
+- Progression (Overall User progression not bound to characters)
 	- XP
 	- Coins (*OmniCoins*)
 	- Unlock maps (via Levels / Shop)
