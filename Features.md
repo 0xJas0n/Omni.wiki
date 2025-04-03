@@ -32,3 +32,4 @@
 	- Growing cloud (map gets smaller)
 	- Pick-ups (Health, Speed, No-Reload)
 	- *Healing* regions
+        - (Enemy) NPC
