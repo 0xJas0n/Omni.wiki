@@ -1,14 +1,14 @@
 # User Services
 
-- Shop
-- Lobby
-- Game Movement and Hit/Collision detection
-- Progression 
+- Shop (REST)
+- Lobby (REST)
+- Game Movement and Hit/Collision detection (UDP, Websocket)
+- Progression (REST)
 
 # Infrastructure Services
 
-- Eureka 
-- Gateway
-- Matchmaking
-- Game Server Manager
-- Authorization
+- Eureka (REST, LB)
+- Gateway (REST)
+- Matchmaking (REST)
+- Game Server Manager (TCP)
+- Authorization (REST)
