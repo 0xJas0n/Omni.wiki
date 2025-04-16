@@ -1,3 +1,14 @@
-# Core Services
+# User Services
 
-- Authorization Service
+- Shop
+- Lobby
+- Game Movement and Hit/Collision detection
+- Progression 
+
+# Infrastructure Services
+
+- Eureka 
+- Gateway
+- Matchmaking
+- Game Server Manager
+- Authorization
