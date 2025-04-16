@@ -37,4 +37,4 @@
 
 |endpoint|header|query|path|body format|body content|response codes|
 |-|-|-|-|-|-|-|
-|/register|\|\|\|json|username(str), email(str), password(str)|201 User created - 400 Malformed Content| 
+|/register|-|-|-|json|username(str), email(str), password(str)|201 User created - 400 Malformed Content| 
